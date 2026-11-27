@@ -208,6 +208,7 @@ function viewIndicators() {
   <section class="hero"><h1>All indicators</h1>
   <p class="lede">Every figure on this site in one searchable table — ${INDICATORS.length}
   indicators with their year and source. Export the table as CSV for your own work.</p></section>
+  <section class="card"><h2>Find an indicator</h2>
     <p><input id="ind-search" type="search" placeholder="Search name or source…" value="${esc(saved.indQ ?? '')}" aria-label="Search indicators">
     <select id="ind-cat" aria-label="Filter by category">${cats.map((c) => `<option${c === cat ? ' selected' : ''}>${c}</option>`).join('')}</select>
     <select id="ind-sort" aria-label="Sort indicators">
